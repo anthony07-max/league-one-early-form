@@ -1,0 +1,1161 @@
+{
+  "seasons": 21,
+  "team_seasons": 503,
+  "matches": 11440,
+  "deductions": 15,
+  "position_accuracy": [
+    {
+      "n": 5,
+      "spearman_pos": 0.493,
+      "mae_places": 5.483,
+      "within_3_places": 0.396,
+      "moved_10_plus": 0.175
+    },
+    {
+      "n": 10,
+      "spearman_pos": 0.61,
+      "mae_places": 4.64,
+      "within_3_places": 0.489,
+      "moved_10_plus": 0.127
+    },
+    {
+      "n": 15,
+      "spearman_pos": 0.719,
+      "mae_places": 3.901,
+      "within_3_places": 0.547,
+      "moved_10_plus": 0.074
+    },
+    {
+      "n": 20,
+      "spearman_pos": 0.772,
+      "mae_places": 3.4,
+      "within_3_places": 0.63,
+      "moved_10_plus": 0.06
+    }
+  ],
+  "predictor_comparison": [
+    {
+      "n": 5,
+      "predictor": "pos",
+      "r2_rest_ppg": 0.1,
+      "mae_rest_ppg": 0.267,
+      "spearman_final_pos": 0.494,
+      "mae_final_pos": 5.479
+    },
+    {
+      "n": 5,
+      "predictor": "ppg",
+      "r2_rest_ppg": 0.107,
+      "mae_rest_ppg": 0.265,
+      "spearman_final_pos": 0.478,
+      "mae_final_pos": 5.519
+    },
+    {
+      "n": 5,
+      "predictor": "gdpg",
+      "r2_rest_ppg": 0.126,
+      "mae_rest_ppg": 0.264,
+      "spearman_final_pos": 0.501,
+      "mae_final_pos": 5.431
+    },
+    {
+      "n": 5,
+      "predictor": "shot_share",
+      "r2_rest_ppg": 0.124,
+      "mae_rest_ppg": 0.26,
+      "spearman_final_pos": 0.508,
+      "mae_final_pos": 5.185
+    },
+    {
+      "n": 5,
+      "predictor": "sot_share",
+      "r2_rest_ppg": 0.138,
+      "mae_rest_ppg": 0.259,
+      "spearman_final_pos": 0.519,
+      "mae_final_pos": 5.233
+    },
+    {
+      "n": 5,
+      "predictor": "combined",
+      "r2_rest_ppg": 0.165,
+      "mae_rest_ppg": 0.255,
+      "spearman_final_pos": 0.535,
+      "mae_final_pos": 5.117
+    },
+    {
+      "n": 10,
+      "predictor": "pos",
+      "r2_rest_ppg": 0.135,
+      "mae_rest_ppg": 0.268,
+      "spearman_final_pos": 0.609,
+      "mae_final_pos": 4.648
+    },
+    {
+      "n": 10,
+      "predictor": "ppg",
+      "r2_rest_ppg": 0.142,
+      "mae_rest_ppg": 0.267,
+      "spearman_final_pos": 0.6,
+      "mae_final_pos": 4.702
+    },
+    {
+      "n": 10,
+      "predictor": "gdpg",
+      "r2_rest_ppg": 0.174,
+      "mae_rest_ppg": 0.263,
+      "spearman_final_pos": 0.63,
+      "mae_final_pos": 4.535
+    },
+    {
+      "n": 10,
+      "predictor": "shot_share",
+      "r2_rest_ppg": 0.175,
+      "mae_rest_ppg": 0.259,
+      "spearman_final_pos": 0.63,
+      "mae_final_pos": 4.505
+    },
+    {
+      "n": 10,
+      "predictor": "sot_share",
+      "r2_rest_ppg": 0.182,
+      "mae_rest_ppg": 0.262,
+      "spearman_final_pos": 0.639,
+      "mae_final_pos": 4.463
+    },
+    {
+      "n": 10,
+      "predictor": "combined",
+      "r2_rest_ppg": 0.214,
+      "mae_rest_ppg": 0.256,
+      "spearman_final_pos": 0.656,
+      "mae_final_pos": 4.378
+    },
+    {
+      "n": 15,
+      "predictor": "pos",
+      "r2_rest_ppg": 0.202,
+      "mae_rest_ppg": 0.272,
+      "spearman_final_pos": 0.718,
+      "mae_final_pos": 3.905
+    },
+    {
+      "n": 15,
+      "predictor": "ppg",
+      "r2_rest_ppg": 0.203,
+      "mae_rest_ppg": 0.273,
+      "spearman_final_pos": 0.716,
+      "mae_final_pos": 3.93
+    },
+    {
+      "n": 15,
+      "predictor": "gdpg",
+      "r2_rest_ppg": 0.244,
+      "mae_rest_ppg": 0.266,
+      "spearman_final_pos": 0.724,
+      "mae_final_pos": 3.857
+    },
+    {
+      "n": 15,
+      "predictor": "shot_share",
+      "r2_rest_ppg": 0.211,
+      "mae_rest_ppg": 0.269,
+      "spearman_final_pos": 0.733,
+      "mae_final_pos": 3.726
+    },
+    {
+      "n": 15,
+      "predictor": "sot_share",
+      "r2_rest_ppg": 0.217,
+      "mae_rest_ppg": 0.271,
+      "spearman_final_pos": 0.728,
+      "mae_final_pos": 3.889
+    },
+    {
+      "n": 15,
+      "predictor": "combined",
+      "r2_rest_ppg": 0.272,
+      "mae_rest_ppg": 0.262,
+      "spearman_final_pos": 0.736,
+      "mae_final_pos": 3.817
+    },
+    {
+      "n": 20,
+      "predictor": "pos",
+      "r2_rest_ppg": 0.201,
+      "mae_rest_ppg": 0.285,
+      "spearman_final_pos": 0.772,
+      "mae_final_pos": 3.4
+    },
+    {
+      "n": 20,
+      "predictor": "ppg",
+      "r2_rest_ppg": 0.224,
+      "mae_rest_ppg": 0.282,
+      "spearman_final_pos": 0.773,
+      "mae_final_pos": 3.417
+    },
+    {
+      "n": 20,
+      "predictor": "gdpg",
+      "r2_rest_ppg": 0.257,
+      "mae_rest_ppg": 0.274,
+      "spearman_final_pos": 0.784,
+      "mae_final_pos": 3.338
+    },
+    {
+      "n": 20,
+      "predictor": "shot_share",
+      "r2_rest_ppg": 0.226,
+      "mae_rest_ppg": 0.282,
+      "spearman_final_pos": 0.787,
+      "mae_final_pos": 3.344
+    },
+    {
+      "n": 20,
+      "predictor": "sot_share",
+      "r2_rest_ppg": 0.235,
+      "mae_rest_ppg": 0.282,
+      "spearman_final_pos": 0.786,
+      "mae_final_pos": 3.412
+    },
+    {
+      "n": 20,
+      "predictor": "combined",
+      "r2_rest_ppg": 0.282,
+      "mae_rest_ppg": 0.271,
+      "spearman_final_pos": 0.794,
+      "mae_final_pos": 3.296
+    }
+  ],
+  "bootstrap": [
+    {
+      "n": 5,
+      "better": "gdpg",
+      "than": "ppg",
+      "mse_reduction_pct": 2.157,
+      "ci_low": -1.056,
+      "ci_high": 5.33,
+      "share_of_seasons_better": 0.571
+    },
+    {
+      "n": 5,
+      "better": "sot_share",
+      "than": "ppg",
+      "mse_reduction_pct": 3.494,
+      "ci_low": -2.867,
+      "ci_high": 9.317,
+      "share_of_seasons_better": 0.619
+    },
+    {
+      "n": 5,
+      "better": "combined",
+      "than": "ppg",
+      "mse_reduction_pct": 6.585,
+      "ci_low": 2.725,
+      "ci_high": 10.286,
+      "share_of_seasons_better": 0.762
+    },
+    {
+      "n": 10,
+      "better": "gdpg",
+      "than": "ppg",
+      "mse_reduction_pct": 3.723,
+      "ci_low": 0.47,
+      "ci_high": 7.041,
+      "share_of_seasons_better": 0.762
+    },
+    {
+      "n": 10,
+      "better": "sot_share",
+      "than": "ppg",
+      "mse_reduction_pct": 4.676,
+      "ci_low": -2.032,
+      "ci_high": 10.665,
+      "share_of_seasons_better": 0.619
+    },
+    {
+      "n": 10,
+      "better": "combined",
+      "than": "ppg",
+      "mse_reduction_pct": 8.454,
+      "ci_low": 3.28,
+      "ci_high": 12.902,
+      "share_of_seasons_better": 0.81
+    },
+    {
+      "n": 15,
+      "better": "gdpg",
+      "than": "ppg",
+      "mse_reduction_pct": 5.11,
+      "ci_low": 1.142,
+      "ci_high": 8.548,
+      "share_of_seasons_better": 0.81
+    },
+    {
+      "n": 15,
+      "better": "sot_share",
+      "than": "ppg",
+      "mse_reduction_pct": 1.682,
+      "ci_low": -5.129,
+      "ci_high": 7.88,
+      "share_of_seasons_better": 0.571
+    },
+    {
+      "n": 15,
+      "better": "combined",
+      "than": "ppg",
+      "mse_reduction_pct": 8.552,
+      "ci_low": 4.423,
+      "ci_high": 12.668,
+      "share_of_seasons_better": 0.857
+    },
+    {
+      "n": 20,
+      "better": "gdpg",
+      "than": "ppg",
+      "mse_reduction_pct": 4.253,
+      "ci_low": 0.606,
+      "ci_high": 8.172,
+      "share_of_seasons_better": 0.667
+    },
+    {
+      "n": 20,
+      "better": "sot_share",
+      "than": "ppg",
+      "mse_reduction_pct": 1.428,
+      "ci_low": -6.645,
+      "ci_high": 8.602,
+      "share_of_seasons_better": 0.524
+    },
+    {
+      "n": 20,
+      "better": "combined",
+      "than": "ppg",
+      "mse_reduction_pct": 7.481,
+      "ci_low": 3.604,
+      "ci_high": 11.095,
+      "share_of_seasons_better": 0.762
+    }
+  ],
+  "sensitivity_ex_1920": [
+    {
+      "n": 5,
+      "predictor": "ppg",
+      "r2_rest_ppg": 0.102
+    },
+    {
+      "n": 5,
+      "predictor": "gdpg",
+      "r2_rest_ppg": 0.121
+    },
+    {
+      "n": 5,
+      "predictor": "combined",
+      "r2_rest_ppg": 0.157
+    },
+    {
+      "n": 10,
+      "predictor": "ppg",
+      "r2_rest_ppg": 0.137
+    },
+    {
+      "n": 10,
+      "predictor": "gdpg",
+      "r2_rest_ppg": 0.164
+    },
+    {
+      "n": 10,
+      "predictor": "combined",
+      "r2_rest_ppg": 0.204
+    },
+    {
+      "n": 15,
+      "predictor": "ppg",
+      "r2_rest_ppg": 0.201
+    },
+    {
+      "n": 15,
+      "predictor": "gdpg",
+      "r2_rest_ppg": 0.234
+    },
+    {
+      "n": 15,
+      "predictor": "combined",
+      "r2_rest_ppg": 0.262
+    },
+    {
+      "n": 20,
+      "predictor": "ppg",
+      "r2_rest_ppg": 0.237
+    },
+    {
+      "n": 20,
+      "predictor": "gdpg",
+      "r2_rest_ppg": 0.259
+    },
+    {
+      "n": 20,
+      "predictor": "combined",
+      "r2_rest_ppg": 0.284
+    }
+  ],
+  "regression_to_mean": [
+    {
+      "n": 5,
+      "slope_ppg": 0.185,
+      "regression_to_mean_pct": 81.531,
+      "slope_gdpg": 0.154,
+      "top2_early_ppg": 2.471,
+      "top2_rest_ppg": 1.582,
+      "bottom4_early_ppg": 0.5,
+      "bottom4_rest_ppg": 1.215,
+      "league_mean_ppg": 1.368
+    },
+    {
+      "n": 10,
+      "slope_ppg": 0.283,
+      "regression_to_mean_pct": 71.715,
+      "slope_gdpg": 0.237,
+      "top2_early_ppg": 2.24,
+      "top2_rest_ppg": 1.66,
+      "bottom4_early_ppg": 0.692,
+      "bottom4_rest_ppg": 1.201,
+      "league_mean_ppg": 1.369
+    },
+    {
+      "n": 15,
+      "slope_ppg": 0.423,
+      "regression_to_mean_pct": 57.65,
+      "slope_gdpg": 0.341,
+      "top2_early_ppg": 2.133,
+      "top2_rest_ppg": 1.747,
+      "bottom4_early_ppg": 0.802,
+      "bottom4_rest_ppg": 1.202,
+      "league_mean_ppg": 1.367
+    },
+    {
+      "n": 20,
+      "slope_ppg": 0.497,
+      "regression_to_mean_pct": 50.288,
+      "slope_gdpg": 0.382,
+      "top2_early_ppg": 2.081,
+      "top2_rest_ppg": 1.704,
+      "bottom4_early_ppg": 0.842,
+      "bottom4_rest_ppg": 1.164,
+      "league_mean_ppg": 1.367
+    }
+  ],
+  "outcomes_by_band": [
+    {
+      "n": 5,
+      "band": "1st-2nd",
+      "teams": 42,
+      "promoted": 0.262,
+      "top6": 0.595,
+      "relegated": 0.0
+    },
+    {
+      "n": 5,
+      "band": "3rd-6th",
+      "teams": 84,
+      "promoted": 0.226,
+      "top6": 0.464,
+      "relegated": 0.048
+    },
+    {
+      "n": 5,
+      "band": "7th-12th",
+      "teams": 126,
+      "promoted": 0.135,
+      "top6": 0.278,
+      "relegated": 0.056
+    },
+    {
+      "n": 5,
+      "band": "13th-18th",
+      "teams": 126,
+      "promoted": 0.079,
+      "top6": 0.127,
+      "relegated": 0.222
+    },
+    {
+      "n": 5,
+      "band": "19th-20th",
+      "teams": 42,
+      "promoted": 0.095,
+      "top6": 0.167,
+      "relegated": 0.286
+    },
+    {
+      "n": 5,
+      "band": "21st-24th",
+      "teams": 83,
+      "promoted": 0.024,
+      "top6": 0.048,
+      "relegated": 0.386
+    },
+    {
+      "n": 10,
+      "band": "1st-2nd",
+      "teams": 42,
+      "promoted": 0.476,
+      "top6": 0.81,
+      "relegated": 0.0
+    },
+    {
+      "n": 10,
+      "band": "3rd-6th",
+      "teams": 84,
+      "promoted": 0.214,
+      "top6": 0.536,
+      "relegated": 0.024
+    },
+    {
+      "n": 10,
+      "band": "7th-12th",
+      "teams": 126,
+      "promoted": 0.119,
+      "top6": 0.238,
+      "relegated": 0.095
+    },
+    {
+      "n": 10,
+      "band": "13th-18th",
+      "teams": 126,
+      "promoted": 0.063,
+      "top6": 0.095,
+      "relegated": 0.183
+    },
+    {
+      "n": 10,
+      "band": "19th-20th",
+      "teams": 42,
+      "promoted": 0.024,
+      "top6": 0.071,
+      "relegated": 0.238
+    },
+    {
+      "n": 10,
+      "band": "21st-24th",
+      "teams": 83,
+      "promoted": 0.012,
+      "top6": 0.024,
+      "relegated": 0.434
+    },
+    {
+      "n": 15,
+      "band": "1st-2nd",
+      "teams": 42,
+      "promoted": 0.5,
+      "top6": 0.929,
+      "relegated": 0.0
+    },
+    {
+      "n": 15,
+      "band": "3rd-6th",
+      "teams": 84,
+      "promoted": 0.31,
+      "top6": 0.571,
+      "relegated": 0.012
+    },
+    {
+      "n": 15,
+      "band": "7th-12th",
+      "teams": 126,
+      "promoted": 0.087,
+      "top6": 0.246,
+      "relegated": 0.056
+    },
+    {
+      "n": 15,
+      "band": "13th-18th",
+      "teams": 126,
+      "promoted": 0.032,
+      "top6": 0.04,
+      "relegated": 0.183
+    },
+    {
+      "n": 15,
+      "band": "19th-20th",
+      "teams": 42,
+      "promoted": 0.0,
+      "top6": 0.024,
+      "relegated": 0.333
+    },
+    {
+      "n": 15,
+      "band": "21st-24th",
+      "teams": 83,
+      "promoted": 0.012,
+      "top6": 0.024,
+      "relegated": 0.458
+    },
+    {
+      "n": 20,
+      "band": "1st-2nd",
+      "teams": 42,
+      "promoted": 0.524,
+      "top6": 0.881,
+      "relegated": 0.0
+    },
+    {
+      "n": 20,
+      "band": "3rd-6th",
+      "teams": 84,
+      "promoted": 0.321,
+      "top6": 0.679,
+      "relegated": 0.024
+    },
+    {
+      "n": 20,
+      "band": "7th-12th",
+      "teams": 126,
+      "promoted": 0.087,
+      "top6": 0.206,
+      "relegated": 0.016
+    },
+    {
+      "n": 20,
+      "band": "13th-18th",
+      "teams": 126,
+      "promoted": 0.016,
+      "top6": 0.04,
+      "relegated": 0.19
+    },
+    {
+      "n": 20,
+      "band": "19th-20th",
+      "teams": 42,
+      "promoted": 0.0,
+      "top6": 0.0,
+      "relegated": 0.238
+    },
+    {
+      "n": 20,
+      "band": "21st-24th",
+      "teams": 83,
+      "promoted": 0.012,
+      "top6": 0.012,
+      "relegated": 0.542
+    }
+  ],
+  "classifiers": [
+    {
+      "n": 5,
+      "predictor": "pos",
+      "target": "promoted",
+      "auc": 0.6932,
+      "brier": 0.104
+    },
+    {
+      "n": 5,
+      "predictor": "pos",
+      "target": "relegated",
+      "auc": 0.7576,
+      "brier": 0.1215
+    },
+    {
+      "n": 5,
+      "predictor": "ppg",
+      "target": "promoted",
+      "auc": 0.6809,
+      "brier": 0.1045
+    },
+    {
+      "n": 5,
+      "predictor": "ppg",
+      "target": "relegated",
+      "auc": 0.7507,
+      "brier": 0.121
+    },
+    {
+      "n": 5,
+      "predictor": "gdpg",
+      "target": "promoted",
+      "auc": 0.6903,
+      "brier": 0.1055
+    },
+    {
+      "n": 5,
+      "predictor": "gdpg",
+      "target": "relegated",
+      "auc": 0.7652,
+      "brier": 0.1189
+    },
+    {
+      "n": 5,
+      "predictor": "shot_share",
+      "target": "promoted",
+      "auc": 0.6708,
+      "brier": 0.1018
+    },
+    {
+      "n": 5,
+      "predictor": "shot_share",
+      "target": "relegated",
+      "auc": 0.7047,
+      "brier": 0.1264
+    },
+    {
+      "n": 5,
+      "predictor": "sot_share",
+      "target": "promoted",
+      "auc": 0.6841,
+      "brier": 0.1035
+    },
+    {
+      "n": 5,
+      "predictor": "sot_share",
+      "target": "relegated",
+      "auc": 0.7212,
+      "brier": 0.1262
+    },
+    {
+      "n": 5,
+      "predictor": "combined",
+      "target": "promoted",
+      "auc": 0.7056,
+      "brier": 0.1031
+    },
+    {
+      "n": 5,
+      "predictor": "combined",
+      "target": "relegated",
+      "auc": 0.7798,
+      "brier": 0.1172
+    },
+    {
+      "n": 10,
+      "predictor": "pos",
+      "target": "promoted",
+      "auc": 0.7666,
+      "brier": 0.0968
+    },
+    {
+      "n": 10,
+      "predictor": "pos",
+      "target": "relegated",
+      "auc": 0.7667,
+      "brier": 0.1199
+    },
+    {
+      "n": 10,
+      "predictor": "ppg",
+      "target": "promoted",
+      "auc": 0.7664,
+      "brier": 0.0972
+    },
+    {
+      "n": 10,
+      "predictor": "ppg",
+      "target": "relegated",
+      "auc": 0.7804,
+      "brier": 0.1172
+    },
+    {
+      "n": 10,
+      "predictor": "gdpg",
+      "target": "promoted",
+      "auc": 0.7827,
+      "brier": 0.0977
+    },
+    {
+      "n": 10,
+      "predictor": "gdpg",
+      "target": "relegated",
+      "auc": 0.7984,
+      "brier": 0.116
+    },
+    {
+      "n": 10,
+      "predictor": "shot_share",
+      "target": "promoted",
+      "auc": 0.7356,
+      "brier": 0.0961
+    },
+    {
+      "n": 10,
+      "predictor": "shot_share",
+      "target": "relegated",
+      "auc": 0.7381,
+      "brier": 0.1212
+    },
+    {
+      "n": 10,
+      "predictor": "sot_share",
+      "target": "promoted",
+      "auc": 0.7771,
+      "brier": 0.0941
+    },
+    {
+      "n": 10,
+      "predictor": "sot_share",
+      "target": "relegated",
+      "auc": 0.7455,
+      "brier": 0.1227
+    },
+    {
+      "n": 10,
+      "predictor": "combined",
+      "target": "promoted",
+      "auc": 0.7988,
+      "brier": 0.0921
+    },
+    {
+      "n": 10,
+      "predictor": "combined",
+      "target": "relegated",
+      "auc": 0.8042,
+      "brier": 0.1155
+    },
+    {
+      "n": 15,
+      "predictor": "pos",
+      "target": "promoted",
+      "auc": 0.8391,
+      "brier": 0.0874
+    },
+    {
+      "n": 15,
+      "predictor": "pos",
+      "target": "relegated",
+      "auc": 0.8215,
+      "brier": 0.111
+    },
+    {
+      "n": 15,
+      "predictor": "ppg",
+      "target": "promoted",
+      "auc": 0.8343,
+      "brier": 0.0896
+    },
+    {
+      "n": 15,
+      "predictor": "ppg",
+      "target": "relegated",
+      "auc": 0.8271,
+      "brier": 0.1077
+    },
+    {
+      "n": 15,
+      "predictor": "gdpg",
+      "target": "promoted",
+      "auc": 0.8378,
+      "brier": 0.0882
+    },
+    {
+      "n": 15,
+      "predictor": "gdpg",
+      "target": "relegated",
+      "auc": 0.8406,
+      "brier": 0.1046
+    },
+    {
+      "n": 15,
+      "predictor": "shot_share",
+      "target": "promoted",
+      "auc": 0.7669,
+      "brier": 0.0916
+    },
+    {
+      "n": 15,
+      "predictor": "shot_share",
+      "target": "relegated",
+      "auc": 0.7606,
+      "brier": 0.1204
+    },
+    {
+      "n": 15,
+      "predictor": "sot_share",
+      "target": "promoted",
+      "auc": 0.7905,
+      "brier": 0.0918
+    },
+    {
+      "n": 15,
+      "predictor": "sot_share",
+      "target": "relegated",
+      "auc": 0.7807,
+      "brier": 0.1194
+    },
+    {
+      "n": 15,
+      "predictor": "combined",
+      "target": "promoted",
+      "auc": 0.8487,
+      "brier": 0.0861
+    },
+    {
+      "n": 15,
+      "predictor": "combined",
+      "target": "relegated",
+      "auc": 0.8472,
+      "brier": 0.1052
+    },
+    {
+      "n": 20,
+      "predictor": "pos",
+      "target": "promoted",
+      "auc": 0.861,
+      "brier": 0.0826
+    },
+    {
+      "n": 20,
+      "predictor": "pos",
+      "target": "relegated",
+      "auc": 0.8526,
+      "brier": 0.1031
+    },
+    {
+      "n": 20,
+      "predictor": "ppg",
+      "target": "promoted",
+      "auc": 0.8696,
+      "brier": 0.0814
+    },
+    {
+      "n": 20,
+      "predictor": "ppg",
+      "target": "relegated",
+      "auc": 0.8543,
+      "brier": 0.1026
+    },
+    {
+      "n": 20,
+      "predictor": "gdpg",
+      "target": "promoted",
+      "auc": 0.8694,
+      "brier": 0.084
+    },
+    {
+      "n": 20,
+      "predictor": "gdpg",
+      "target": "relegated",
+      "auc": 0.8601,
+      "brier": 0.0993
+    },
+    {
+      "n": 20,
+      "predictor": "shot_share",
+      "target": "promoted",
+      "auc": 0.7899,
+      "brier": 0.0896
+    },
+    {
+      "n": 20,
+      "predictor": "shot_share",
+      "target": "relegated",
+      "auc": 0.7659,
+      "brier": 0.1195
+    },
+    {
+      "n": 20,
+      "predictor": "sot_share",
+      "target": "promoted",
+      "auc": 0.831,
+      "brier": 0.0864
+    },
+    {
+      "n": 20,
+      "predictor": "sot_share",
+      "target": "relegated",
+      "auc": 0.7949,
+      "brier": 0.1162
+    },
+    {
+      "n": 20,
+      "predictor": "combined",
+      "target": "promoted",
+      "auc": 0.8834,
+      "brier": 0.0782
+    },
+    {
+      "n": 20,
+      "predictor": "combined",
+      "target": "relegated",
+      "auc": 0.8669,
+      "brier": 0.0995
+    }
+  ],
+  "orient_seasons": [
+    {
+      "season": "2006-07",
+      "final_pos": 20,
+      "final_pts": 51.0,
+      "pos_5": 15,
+      "proj_pts_5": 59.7,
+      "pos_10": 23,
+      "proj_pts_10": 48.0,
+      "pos_15": 24,
+      "proj_pts_15": 48.1,
+      "pos_20": 23,
+      "proj_pts_20": 47.8
+    },
+    {
+      "season": "2007-08",
+      "final_pos": 14,
+      "final_pts": 60.0,
+      "pos_5": 2,
+      "proj_pts_5": 80.6,
+      "pos_10": 4,
+      "proj_pts_10": 71.2,
+      "pos_15": 4,
+      "proj_pts_15": 72.1,
+      "pos_20": 5,
+      "proj_pts_20": 71.9
+    },
+    {
+      "season": "2008-09",
+      "final_pos": 14,
+      "final_pts": 56.0,
+      "pos_5": 10,
+      "proj_pts_5": 62.9,
+      "pos_10": 19,
+      "proj_pts_10": 52.0,
+      "pos_15": 21,
+      "proj_pts_15": 49.2,
+      "pos_20": 18,
+      "proj_pts_20": 53.2
+    },
+    {
+      "season": "2009-10",
+      "final_pos": 17,
+      "final_pts": 51.0,
+      "pos_5": 13,
+      "proj_pts_5": 56.2,
+      "pos_10": 21,
+      "proj_pts_10": 47.6,
+      "pos_15": 19,
+      "proj_pts_15": 47.2,
+      "pos_20": 19,
+      "proj_pts_20": 49.2
+    },
+    {
+      "season": "2010-11",
+      "final_pos": 7,
+      "final_pts": 70.0,
+      "pos_5": 20,
+      "proj_pts_5": 59.7,
+      "pos_10": 22,
+      "proj_pts_10": 58.6,
+      "pos_15": 19,
+      "proj_pts_15": 56.7,
+      "pos_20": 19,
+      "proj_pts_20": 57.8
+    },
+    {
+      "season": "2011-12",
+      "final_pos": 20,
+      "final_pts": 50.0,
+      "pos_5": 24,
+      "proj_pts_5": 48.3,
+      "pos_10": 24,
+      "proj_pts_10": 44.5,
+      "pos_15": 19,
+      "proj_pts_15": 50.8,
+      "pos_20": 17,
+      "proj_pts_20": 54.2
+    },
+    {
+      "season": "2012-13",
+      "final_pos": 7,
+      "final_pts": 71.0,
+      "pos_5": 16,
+      "proj_pts_5": 54.7,
+      "pos_10": 13,
+      "proj_pts_10": 60.6,
+      "pos_15": 19,
+      "proj_pts_15": 52.8,
+      "pos_20": 13,
+      "proj_pts_20": 61.1
+    },
+    {
+      "season": "2013-14",
+      "final_pos": 3,
+      "final_pts": 86.0,
+      "pos_5": 1,
+      "proj_pts_5": 82.7,
+      "pos_10": 1,
+      "proj_pts_10": 88.6,
+      "pos_15": 1,
+      "proj_pts_15": 96.6,
+      "pos_20": 1,
+      "proj_pts_20": 91.0
+    },
+    {
+      "season": "2014-15",
+      "final_pos": 23,
+      "final_pts": 49.0,
+      "pos_5": 14,
+      "proj_pts_5": 61.5,
+      "pos_10": 20,
+      "proj_pts_10": 59.8,
+      "pos_15": 20,
+      "proj_pts_15": 54.2,
+      "pos_20": 22,
+      "proj_pts_20": 51.9
+    },
+    {
+      "season": "2023-24",
+      "final_pos": 11,
+      "final_pts": 65.0,
+      "pos_5": 19,
+      "proj_pts_5": 54.7,
+      "pos_10": 18,
+      "proj_pts_10": 55.3,
+      "pos_15": 14,
+      "proj_pts_15": 60.8,
+      "pos_20": 17,
+      "proj_pts_20": 53.9
+    },
+    {
+      "season": "2024-25",
+      "final_pos": 6,
+      "final_pts": 78.0,
+      "pos_5": 23,
+      "proj_pts_5": 53.2,
+      "pos_10": 20,
+      "proj_pts_10": 55.9,
+      "pos_15": 20,
+      "proj_pts_15": 56.7,
+      "pos_20": 15,
+      "proj_pts_20": 64.3
+    },
+    {
+      "season": "2025-26",
+      "final_pos": 20,
+      "final_pts": 52.0,
+      "pos_5": 13,
+      "proj_pts_5": 60.3,
+      "pos_10": 17,
+      "proj_pts_10": 53.6,
+      "pos_15": 20,
+      "proj_pts_15": 55.3,
+      "pos_20": 14,
+      "proj_pts_20": 59.4
+    }
+  ],
+  "orient_mean_abs_move_after_10": 6.333333333333333,
+  "orient_mae_proj_pts_10": 7.974999999999999,
+  "current": {
+    "season": "2026-27",
+    "data_to": "2026-10-21",
+    "model_n": 10,
+    "resid_sd_ppg": 0.31892755619561614,
+    "orient": {
+      "team": "Leyton Orient",
+      "played": 11,
+      "pts": 14,
+      "gd": 3.0,
+      "sot_share": 0.5,
+      "pos_now": 12,
+      "pred_rest_ppg": 1.3953274990448936,
+      "proj_pts": 62.83646246657128,
+      "proj_sd": 11.162464466846565,
+      "median_pos": 13.0,
+      "p_top2": 0.0246,
+      "p_top6": 0.1475,
+      "p_bottom4": 0.07475
+    }
+  }
+}
